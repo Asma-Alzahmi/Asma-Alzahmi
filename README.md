@@ -1,37 +1,50 @@
-# Hi, I'm Asma 👋
+<p align="center">
+  <img src="profile-art/garden.gif" width="100%" alt="Asma Alzahmi — Computer Vision, AI and Full-Stack Development. A white bunny holds a red apple beneath strawberry vines.">
+</p>
 
-Software developer building practical AI tools, computer-vision workflows, and web applications.
+<p align="center">
+  <a href="https://asma-alzahmi.github.io/"><img src="profile-art/portfolio.png" width="112" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/asma-alzahmi-3ab0933b1/"><img src="profile-art/linkedin.png" width="112" alt="LinkedIn"></a>
+  <a href="mailto:Asmaalzahmi725@gmail.com"><img src="profile-art/email.png" width="112" alt="Email"></a>
+</p>
 
-I enjoy turning messy real-world problems into focused, explainable software - from local LLM assistants to production-style React applications and research-oriented vision pipelines.
+## Hi, I’m Asma 🍓
 
-## What I work with
+I’m a Computer Science graduate from **United Arab Emirates University**. I build computer vision tools in Python and full-stack applications with React and Node.js.
 
-- **Languages:** Python, JavaScript, SQL
-- **AI and data:** RAG, embeddings, LangChain, ChromaDB, Ollama, NumPy, pandas, SciPy
-- **Computer vision:** OpenCV, ArUco markers, image segmentation, geometric measurement
-- **Web development:** React, Vite, Node.js, Express, REST APIs
-- **Tools and practices:** Git, GitHub, Streamlit, pytest, environment-based configuration
+My favorite part of a project is turning a technical idea into something people can try, like estimating the weight of a meal from a photo or asking a question about a course in plain language.
 
-## Featured projects
+I’m based in the UAE and open to graduate roles in AI, computer vision, and software development.
 
-### [Wijhati AI](https://github.com/Asma-Alzahmi/Wijhati-AI)
+## Selected projects
 
-An AI-powered career and education path advisor for UAE students, built with React, Vite, Express, local JSON storage, and Ollama.
+### Food weight estimation from a single photo
 
-### [Food Weight Estimation](https://github.com/Asma-Alzahmi/foodWeight)
+As a Computer Vision Software Intern at **Fujairah Research Center**, I used an ArUco marker to establish scale, corrected the camera perspective, and segmented the food from the background. I estimated each portion’s volume from its shape and used food density to convert that estimate into grams.
 
-An explainable computer-vision pipeline for estimating food weight from a single image using calibration, perspective correction, segmentation, shape models, density, and uncertainty.
+I built a Streamlit interface and analyzed **72 photographs of 24 measured portions** to calibrate the system and document its limitations.
 
-### [UAEU CS Student Assistant Chatbot](https://github.com/Asma-Alzahmi/student_assistant_chatbot)
+`Python` · `OpenCV` · `Streamlit`
 
-A retrieval-augmented Streamlit assistant that answers Computer Science course questions using a local knowledge base, vector search, embeddings, and Ollama.
+### UAEU student assistance chatbot
 
-## Current focus
+My team and I built a chatbot that finds passages in course documents and uses them to answer student questions. We paired semantic search with locally hosted language models using retrieval-augmented generation (RAG). I built the Streamlit interface where students ask questions.
 
-- Building reliable, privacy-aware AI applications
-- Improving evaluation and explainability for ML-assisted tools
-- Designing clean developer experiences and reproducible local setup
+`LangChain` · `ChromaDB` · `Ollama` · `Llama 3` · `Phi-3.5`
 
-## Let's connect
+### Wijhati AI
 
-The best place to see what I'm building is here on GitHub. Feel free to explore the repositories and open an issue or discussion on a project.
+For our senior project, my team and I built a career and education advisor. Students describe their interests and goals, then explore suggested career paths and a personalized learning roadmap. We integrated the OpenAI API and Hugging Face models into a full-stack web application.
+
+`React` · `Node.js` · `PostgreSQL` · `OpenAI API` · `Hugging Face`
+
+## Education
+
+**BSc in Computer Science** · United Arab Emirates University · 2022–2026  
+GPA **3.67** · Dean’s List in Spring 2025, Fall 2025, and Spring 2026
+
+---
+
+<p align="center">
+  <a href="https://asma-alzahmi.github.io/"><strong>Visit my portfolio garden</strong></a> · <a href="https://github.com/Asma-Alzahmi/Asma-Alzahmi.github.io">Explore the website code</a>
+</p>
