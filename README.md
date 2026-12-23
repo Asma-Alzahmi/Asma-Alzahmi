@@ -41,7 +41,7 @@ For our senior project, my team and I built a career and education advisor. Stud
 ## Education
 
 **BSc in Computer Science** · United Arab Emirates University · 2022–2026  
-GPA **3.67** · Dean’s List in Spring 2025, Fall 2025, and Spring 2026
+· Dean’s List in Spring 2025, Fall 2025, and Spring 2026
 
 ---
 
